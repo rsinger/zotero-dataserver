@@ -24,7 +24,6 @@
     ***** END LICENSE BLOCK *****
 */
 
-require_once('Zend/Db/Profiler.php');
 require_once('Zend/Db/Adapter/Mysqli.php');
 require_once('Zend/Db/Statement/Mysqli.php');
 require_once('Zend/Db/Statement/Mysqli/Exception.php');
