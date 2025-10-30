@@ -6,6 +6,7 @@ SetEnvIf X-Forwarded-For "192.168.1.|" !ACCESS_CONTROL
 order deny,allow
 deny from env=ACCESS_CONTROL
 
+php_flag short_open_tag On
 php_value include_path "../include"
 php_value auto_prepend_file "header.inc.php"
 php_value auto_append_file "footer.inc.php"
